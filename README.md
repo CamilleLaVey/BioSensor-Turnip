@@ -4,7 +4,7 @@ BioSensor is an independently developed Vulkan driver for Qualcomm Adreno GPUs o
 
 It is distributed as an Adrenotools-compatible driver package, making it easy to use with emulators and other Android applications that support loading custom Vulkan drivers.
 
-The latest release is **BioSensor MK-V**. You can find it on the [Releases](../../releases) page.
+The latest release is **BioSensor MK-VI**. You can find it on the [Releases](../../releases) page.
 
 ## Requirements
 
@@ -52,6 +52,7 @@ If your application supports custom environment variables, you can use the follo
 | `TU_DESCRIPTOR_HEAP=0` | Disables `VK_EXT_descriptor_heap`. |
 | `TU_DRAW_TABLE=0` | Disables the fixed-stride draw table. |
 | `TU_DEBUG=computeq` | Enables the experimental LPAC compute queue. |
+| `tu_vram_size_mb=<MiB>` | Sets the video memory size reported to applications, up to 7/8 of the system RAM. |
 | `tu_expose_shader_float64=true` | Exposes software-emulated fp64 support to applications. This is already enabled by default for DXVK and vkd3d-proton. |
 
 Most of these options are intended for troubleshooting, compatibility testing, or experimenting with individual driver features. Unless you have a specific reason to change them, the bundled defaults are recommended.

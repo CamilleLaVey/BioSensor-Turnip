@@ -4,6 +4,12 @@ BioSensor is built on the work of the upstream [Mesa](https://gitlab.freedesktop
 
 Third-party license notices for every release are included in `NOTICE.txt`, both in this repository and inside each release package.
 
+## BioSensor MK-VI
+
+| Source | License | Used in BioSensor | How |
+| --- | --- | --- | --- |
+| [Mesa](https://gitlab.freedesktop.org/mesa/mesa) commits merged after the base revision | MIT | LRZ with input attachments, 8/16-bit conversion folding, indirect `gl_DrawID`, Adreno 7xx early preamble and Adreno 830 indexed-draw workarounds, binning preamble on Adreno 710/720/722, descriptor heap loads, fragment density map tile layout, register merging, descriptor ID allocation, pipeline state fixes, game profiles | Ported and adapted |
+
 ## BioSensor MK-V
 
 | Source | License | Used in BioSensor | How |
